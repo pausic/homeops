@@ -32,6 +32,7 @@ spec:
               AUTO_SCALE_UP: "true"
               AUTO_SCALE_DOWN: "true"
               AUTO_SCALE_DOWN_AFTER: 10m
+              AUTO_SCALE_WAKE_KICK_MESSAGE: "Encendiendo..."
               API_BINDING: ":8080"
               METRICS_BACKEND: prometheus
               RECORD_LOGINS: "true"

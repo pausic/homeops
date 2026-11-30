@@ -85,7 +85,7 @@ spec:
       mc-router.itzg.me/externalServerName: "mc2.${SECRET_DOMAIN},mc2.${SECRET_PUBLIC_DOMAIN}"
       mc-router.itzg.me/autoScaleAsleepMOTD: "Apagado - Conectate para encender"
       mc-router.itzg.me/autoScaleLoadingMOTD: "Un momentito..."
-      mc-router.itzg.me/autoScaleWaitTimeout: "120s"
+      mc-router.itzg.me/autoScaleWaitTimeout: "5m"
     persistence:
       dataDir:
         enabled: true
