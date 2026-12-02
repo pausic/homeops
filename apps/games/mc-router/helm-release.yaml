@@ -22,7 +22,7 @@ spec:
           app:
             image:
               repository: itzg/mc-router
-              tag: 1.56.5
+              tag: 1.57.2
             env:
               IN_KUBE_CLUSTER: "true"
               KUBE_NAMESPACE:
@@ -33,6 +33,7 @@ spec:
               AUTO_SCALE_DOWN: "true"
               AUTO_SCALE_DOWN_AFTER: 10m
               AUTO_SCALE_WAKE_KICK_MESSAGE: "Encendiendo..."
+              AUTO_SCALE_WAKE_HOLD: 5m
               API_BINDING: ":8080"
               METRICS_BACKEND: prometheus
               RECORD_LOGINS: "true"
