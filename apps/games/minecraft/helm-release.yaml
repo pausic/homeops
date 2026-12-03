@@ -68,6 +68,8 @@ spec:
           - chunky:86FKD9qx # 1.5.66
           - tabtps:prer9z2m # 1.4.3 (fabric-mc26.3)
       motd: "deadlock lovers"
+      worldSaveName: Ethernal
+      levelSeed: "5679974330809978361"
       onlineMode: true
       whitelist: "${MC_WHITELIST}"
       ops: "Pau__"
@@ -89,7 +91,7 @@ spec:
     persistence:
       dataDir:
         enabled: true
-        existingClaim: minecraft-data
+        existingClaim: minecraft-ethernal-data
     extraDeploy:
       - apiVersion: monitoring.coreos.com/v1
         kind: ServiceMonitor
