@@ -53,6 +53,8 @@ spec:
       initialDelaySeconds: 0
     extraEnv:
       ENFORCE_WHITELIST: "true"
+      FABRIC_LOADER_VERSION: "0.20.1"
+      FABRIC_LAUNCHER_VERSION: "1.1.2"
     minecraftServer:
       eula: "TRUE"
       type: FABRIC
