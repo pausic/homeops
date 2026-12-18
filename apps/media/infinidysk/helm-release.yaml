@@ -1,0 +1,38 @@
+apiVersion: helm.toolkit.fluxcd.io/v2
+kind: HelmRelease
+metadata:
+  name: infinidysk
+  namespace: media
+spec:
+  interval: 15m
+  chartRef:
+    kind: OCIRepository
+    name: infinidysk
+    namespace: flux-system
+  values:
+    puid: 1000
+    pgid: 1000
+    timezone: Europe/Madrid
+    fuse:
+      enabled: true
+      hostMountPath: /mnt
+    nodeSelector:
+      kubernetes.io/hostname: coreops
+    persistence:
+      storageClass: longhorn-retain
+      size: 10Gi
+    settings:
+      imports.strategy: symlinks
+      imports.library_dirs:
+        - path: /mnt/plex/Movies
+        - path: /mnt/plex/TV
+    secretSettings:
+      arr_instances:
+        - name: Sonarr
+          profile: sonarr
+          url: http://sonarr.media:80
+          api_key: "${SECRET_SONARR_API_KEY}"
+        - name: Radarr
+          profile: radarr
+          url: http://radarr.media:80
+          api_key: "${SECRET_RADARR_API_KEY}"

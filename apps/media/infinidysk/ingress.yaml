@@ -1,0 +1,27 @@
+apiVersion: traefik.io/v1alpha1
+kind: IngressRoute
+metadata:
+  name: infinidysk
+  namespace: media
+  annotations:
+    gethomepage.dev/enabled: "true"
+    gethomepage.dev/name: InfiniDysk
+    gethomepage.dev/description: Usenet media streaming
+    gethomepage.dev/group: Media
+    gethomepage.dev/icon: nzbdav.png
+    gethomepage.dev/href: https://inf.${SECRET_DOMAIN}
+spec:
+  entryPoints:
+    - web
+    - websecure
+  routes:
+    - match: Host(`inf.${SECRET_DOMAIN}`)
+      kind: Rule
+      services:
+        - name: infinidysk
+          port: 3000
+      middlewares:
+        - name: trusted-only
+          namespace: kube-system
+        - name: redirect-to-https
+          namespace: kube-system
