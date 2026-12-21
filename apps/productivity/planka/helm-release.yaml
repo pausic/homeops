@@ -20,7 +20,7 @@ spec:
           app:
             image:
               repository: ghcr.io/linuxserver/planka
-              tag: 2.2.1@sha256:18e254c6f9fae2b5c0aef24e6a63ac18e5e896da3d7751f8a419320f788a872d
+              tag: 2.3.1@sha256:ccca12cd54bda06a841badb2f1dd737feb81f12705df7a5b7d41b4736ef12979
             securityContext:
               allowPrivilegeEscalation: false
               readOnlyRootFilesystem: false
