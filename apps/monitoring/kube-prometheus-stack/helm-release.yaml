@@ -14,7 +14,7 @@ spec:
         kind: HelmRepository
         name: prometheus-community-charts
         namespace: flux-system
-      version: 92.22.0
+      version: 96.9.1
   install:
     remediation:
       retries: 3
