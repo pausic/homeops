@@ -79,6 +79,9 @@ spec:
       config:
         enabled: true
         type: persistentVolumeClaim
+        labels:
+          recurring-job.longhorn.io/source: enabled
+          recurring-job-group.longhorn.io/b2: enabled
         storageClass: longhorn-retain
         accessMode: ReadWriteOnce
         size: 5Gi

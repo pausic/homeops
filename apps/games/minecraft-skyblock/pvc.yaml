@@ -3,6 +3,9 @@ kind: PersistentVolumeClaim
 metadata:
   name: minecraft-skyblock-data
   namespace: games
+  labels:
+    recurring-job.longhorn.io/source: enabled
+    recurring-job-group.longhorn.io/b2: enabled
   annotations:
     kustomize.toolkit.fluxcd.io/prune: disabled
 spec:

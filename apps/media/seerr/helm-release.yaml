@@ -9,6 +9,10 @@ spec:
     kind: OCIRepository
     name: seerr-chart
     namespace: flux-system
+  commonMetadata:
+    labels:
+      recurring-job.longhorn.io/source: enabled
+      recurring-job-group.longhorn.io/b2: enabled
   values:
     image:
       registry: ghcr.io
