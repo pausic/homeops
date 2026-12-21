@@ -26,7 +26,7 @@ spec:
           app:
             image:
               repository: fatedier/frpc
-              tag: v0.72.0 # keep in step with frps on the VPS
+              tag: v0.72.1 # keep in step with frps on the VPS
             args: ["-c", "/etc/frp/frpc.toml"]
             securityContext:
               allowPrivilegeEscalation: false
