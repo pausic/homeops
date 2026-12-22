@@ -18,7 +18,7 @@ spec:
             image:
               repository: ghcr.io/jellyfin/jellyfin
               pullPolicy: IfNotPresent
-              tag: 12.4
+              tag: "12.4"
             env:
               TZ: "Europe/Madrid"
             resources:

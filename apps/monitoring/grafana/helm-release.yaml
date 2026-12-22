@@ -1,4 +1,3 @@
----
 apiVersion: helm.toolkit.fluxcd.io/v2
 kind: HelmRelease
 metadata:
@@ -12,9 +11,9 @@ spec:
       reconcileStrategy: ChartVersion
       sourceRef:
         kind: HelmRepository
-        name: grafana-charts
+        name: grafana-community-charts
         namespace: flux-system
-      version: 10.5.15
+      version: 15.5.1
   install:
     remediation:
       retries: 3
@@ -24,12 +23,12 @@ spec:
   values:
     adminUser: admin
     adminPassword: "${SECRET_GRAFANA_ADMIN_PASSWORD}"
-
+    deploymentStrategy:
+      type: Recreate
     persistence:
       enabled: true
       storageClassName: longhorn-retain
       size: 1Gi
-
     datasources:
       datasources.yaml:
         apiVersion: 1
@@ -43,7 +42,6 @@ spec:
             type: prometheus
             url: http://kube-prometheus-stack-prometheus.monitoring.svc.cluster.local:9090
             access: proxy
-
     grafana.ini:
       server:
         root_url: https://grafana.${SECRET_DOMAIN}
