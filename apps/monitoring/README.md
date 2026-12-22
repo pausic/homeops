@@ -10,6 +10,16 @@
 * [grafana/helm-release.yaml](grafana/helm-release.yaml) - HelmRelease for Grafana
 * [grafana/ingress.yaml](grafana/ingress.yaml) - IngressRoute for Grafana
 
+## homeassistant
+
+* [homeassistant/helm-release.yaml](homeassistant/helm-release.yaml) - HelmRelease for Home Assistant
+* [homeassistant/ingress.yaml](homeassistant/ingress.yaml) - IngressRoute for Home Assistant
+
+## homepage
+
+* [homepage/helm-release.yaml](homepage/helm-release.yaml) - HelmRelease for Homepage
+* [homepage/ingress.yaml](homepage/ingress.yaml) - IngressRoute for Homepage
+
 ## kube-prometheus-stack
 
 * [kube-prometheus-stack/helm-release.yaml](kube-prometheus-stack/helm-release.yaml) - HelmRelease for kube-prometheus-stack
