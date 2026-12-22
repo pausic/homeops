@@ -20,6 +20,7 @@ spec:
     defaultBackupStore:
       backupTarget: "${SECRET_S3_BUCKET_URL}/longhorn/"
       backupTargetCredentialSecret: s3-backup-credentials
+      pollInterval: 21600
     metrics:
       serviceMonitor:
         enabled: true
