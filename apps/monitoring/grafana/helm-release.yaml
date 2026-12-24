@@ -13,7 +13,7 @@ spec:
         kind: HelmRepository
         name: grafana-community-charts
         namespace: flux-system
-      version: 15.5.1
+      version: 15.5.4
   install:
     remediation:
       retries: 3
