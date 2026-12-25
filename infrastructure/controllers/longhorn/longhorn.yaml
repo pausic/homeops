@@ -12,7 +12,7 @@ spec:
         kind: HelmRepository
         name: longhorn-repo
         namespace: flux-system
-      version: 1.11.2
+      version: 1.13.1
   interval: 1m0s
   values:
     defaultSettings:
